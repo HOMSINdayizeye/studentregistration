@@ -13,6 +13,7 @@ def register(request):
             student_gender=  form.cleaned_data['student_gender']
             student_address= form.cleaned_data['student_address']
             student_marks =  form.cleaned_data['student_marks'] 
+            student_talent = form.cleaned_data['student_talent']
 
             return render(request, 'views.html', {'student_name':'student_name'})
         else:

@@ -8,4 +8,5 @@ class RegistrationForm(forms.Form):
     student_gender = forms.CharField(label='Student Gender', max_length=10)
     student_address = forms.CharField(label='Student Address', max_length=10, widget=forms.Textarea())
     student_marks = forms.IntegerField(label ='student marks ')
+    studemt_talent = forms.IntegerField(label ='student talent')
     
