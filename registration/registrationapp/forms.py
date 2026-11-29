@@ -9,4 +9,4 @@ class RegistrationForm(forms.Form):
     student_address = forms.CharField(label='Student Address', max_length=10, widget=forms.Textarea())
     student_marks = forms.IntegerField(label ='student marks ')
     studemt_talent = forms.IntegerField(label ='student talent')
-    student_street = forms.CharField(max_length =100)  
+    student_street = forms.CharField(max_length =100, label= 'student street')  
