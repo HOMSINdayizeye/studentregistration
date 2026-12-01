@@ -15,7 +15,8 @@ def register(request):
             student_marks =  form.cleaned_data['student_marks'] 
             student_talent = form.cleaned_data['student_talent']
             student_street = form.cleaned_data['student_street']
-            studentis_active= form.cleaned_data['studentis_active']
+            studentis_active=form.cleaned_data['studentis_active']
+            student_city =  form.cleaned_data['student_city']
 
             return render(request, 'views.html', {'student_name':'student_name'})
         else:

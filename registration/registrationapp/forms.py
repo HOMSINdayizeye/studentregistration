@@ -11,3 +11,4 @@ class RegistrationForm(forms.Form):
     studemt_talent = forms.IntegerField(label ='student talent')
     student_street = forms.CharField(max_length =100, label= 'student street')  
     studentis_active= forms.BooleanField()
+    student_city = forms.CharField(max_length=100, label='student city')
